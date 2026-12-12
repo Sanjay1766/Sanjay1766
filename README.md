@@ -63,6 +63,14 @@ I prioritize systems that are **private-first, cost-efficient, and production-re
 
 ---
 
+<!-- AUTO-ACTIVITY:START -->
+## Portfolio at a glance
+
+Public repository statistics and recently pushed projects will appear here after the first successful automated refresh.
+<!-- AUTO-ACTIVITY:END -->
+
+---
+
 ## GitHub Statistics
 
 <p align="center">
