@@ -106,28 +106,11 @@ I prioritize systems that are **private-first, cost-efficient, and production-re
 
 ---
 
-## LeetCode Statistics
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/sanjay3954?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="75%" />
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/sanjay3954" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-sanjay3954-1D3557?style=flat-square&logo=leetcode&logoColor=FFA116" />
-  </a>
-</p>
-
----
-
 ## Connect
 
 <p align="center">
   <a href="https://github.com/Sanjay1766" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Sanjay1766-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/sanjay3954" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-sanjay3954-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
   </a>
 </p>
 
