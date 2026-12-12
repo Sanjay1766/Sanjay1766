@@ -66,7 +66,25 @@ I prioritize systems that are **private-first, cost-efficient, and production-re
 <!-- AUTO-ACTIVITY:START -->
 ## Portfolio at a glance
 
-Public repository statistics and recently pushed projects will appear here after the first successful automated refresh.
+| Public GitHub metric | Count |
+| --- | ---: |
+| Public repositories | 30 |
+| Active original public projects | 29 |
+| Stars across public repositories | 12 |
+| Forks across public repositories | 0 |
+| Followers | 9 |
+
+### Recently pushed projects
+
+- [amps_posting](https://github.com/Sanjay1766/amps_posting) — last push: 2026-11-23
+- [Fynd-Hiring-Task](https://github.com/Sanjay1766/Fynd-Hiring-Task) — last push: 2026-11-21
+- [ATLAS](https://github.com/Sanjay1766/ATLAS) — last push: 2026-11-12
+- [Record-to-Report](https://github.com/Sanjay1766/Record-to-Report) — last push: 2026-09-13
+- [Healthcare-Claims-Aging-Dashboard](https://github.com/Sanjay1766/Healthcare-Claims-Aging-Dashboard) — last push: 2026-08-26
+
+*Portfolio snapshot refreshed automatically on 2026-12-12 17:04 UTC.*
+
+*This is an automated metadata summary, not a record of daily manual coding. The profile repository is excluded from the recent-project list.*
 <!-- AUTO-ACTIVITY:END -->
 
 ---
